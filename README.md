@@ -2,11 +2,11 @@
 
 A 3-reel slot machine prototype developed in **Unity 6 (6000.6.4f1)** using C# and Unity UI (uGUI), following clean OOP architecture and data-driven design. Built as an educational game prototype using the supplied assignment art assets.
 
-<img width="1377" height="832" alt="Image" src="https://github.com/user-attachments/assets/025ddb9b-4465-4b4d-8294-7195edcf6ec9" />
+<img width="1901" height="828" alt="Screenshot 2026-11-27 124102" src="https://github.com/user-attachments/assets/36cc187b-7c29-4543-bd75-a9e4246a6d5d" />
 
-<img width="1371" height="815" alt="Image" src="https://github.com/user-attachments/assets/9b045446-3296-4dc1-b6d6-ff93d7f9132a" />
+<img width="1881" height="842" alt="Screenshot 2026-11-27 124041" src="https://github.com/user-attachments/assets/fa48f412-917a-4159-a920-2a2abffff092" />
 
-<img width="1375" height="832" alt="Image" src="https://github.com/user-attachments/assets/151a23a4-49cf-4070-bdf3-a5da3b679ca3" />
+<img width="1892" height="827" alt="Screenshot 2026-11-27 124116" src="https://github.com/user-attachments/assets/09004835-532e-4e31-8af3-d9fbc9160a59" />
 
 ---
 
